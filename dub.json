@@ -1,0 +1,11 @@
+{
+  "name": "rentroll-csv-audit",
+  "description": "Commercial real estate rent roll, T-12, and CAM schedule CSV/OCR reconciliation auditor written in D.",
+  "authors": [
+    "Alex Wu"
+  ],
+  "copyright": "Copyright (c) 2026 Alex Wu",
+  "license": "MIT",
+  "homepage": "https://imagetoexcel.io/",
+  "targetType": "executable"
+}
